@@ -1,0 +1,375 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "All Round Gothic";
+  src:
+    url("/fonts/AllRoundGothic-Medium.woff2") format("woff2"),
+    url("/fonts/AllRoundGothic-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "All Round Gothic";
+  src:
+    url("/fonts/AllRoundGothic-Demi.woff2") format("woff2"),
+    url("/fonts/AllRoundGothic-Demi.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "All Round Gothic";
+  src:
+    url("/fonts/AllRoundGothic-Bold.woff2") format("woff2"),
+    url("/fonts/AllRoundGothic-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Articulat CF";
+  src:
+    url("/fonts/ArticulatCF-Regular.woff2") format("woff2"),
+    url("/fonts/ArticulatCF-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Articulat CF";
+  src:
+    url("/fonts/ArticulatCF-Medium.woff2") format("woff2"),
+    url("/fonts/ArticulatCF-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Articulat CF";
+  src:
+    url("/fonts/ArticulatCF-DemiBold.woff2") format("woff2"),
+    url("/fonts/ArticulatCF-DemiBold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --volsa-blue: #3d74d5;
+  --volsa-sky: #52aff1;
+  --volsa-navy: #12284f;
+  --volsa-ink: #1b335c;
+  --volsa-mist: #f4f8fd;
+  --volsa-cloud: #e7f1fb;
+  --volsa-foam: #d5e8f8;
+  --volsa-line: #d5e3f2;
+  --background: #f7fbff;
+  --foreground: #12284f;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-volsa-blue: var(--volsa-blue);
+  --color-volsa-sky: var(--volsa-sky);
+  --color-volsa-navy: var(--volsa-navy);
+  --color-volsa-ink: var(--volsa-ink);
+  --color-volsa-mist: var(--volsa-mist);
+  --color-volsa-cloud: var(--volsa-cloud);
+  --color-volsa-foam: var(--volsa-foam);
+  --color-volsa-line: var(--volsa-line);
+  --font-brand: "All Round Gothic", var(--font-nunito), ui-rounded, sans-serif;
+  --font-sans: "Articulat CF", var(--font-manrope), ui-sans-serif, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 10% -10%, #e4f2ff 0%, transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, #dceeff 0%, transparent 50%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+.font-brand {
+  font-family: var(--font-brand);
+}
+
+::selection {
+  background: #cfe6fb;
+  color: var(--volsa-navy);
+}
+
+.hero-scroll {
+  height: 280vh;
+}
+
+.hero-pin {
+  position: sticky;
+  top: 64px;
+  height: calc(100dvh - 64px);
+  overflow: hidden;
+}
+
+.box-scene {
+  --box-w: min(46vw, 228px);
+  --box-h: calc(var(--box-w) * 1.498);
+  --box-d: calc(var(--box-w) * 0.375);
+  position: relative;
+  width: min(92vw, 560px);
+  height: min(72vh, 620px);
+  perspective: 1400px;
+  perspective-origin: 50% 42%;
+}
+
+.box-shadow {
+  position: absolute;
+  left: 50%;
+  bottom: 11%;
+  width: calc(var(--box-w) * 1.35);
+  height: 28px;
+  transform: translateX(-50%);
+  background: radial-gradient(ellipse at center, rgba(18, 40, 79, 0.22), transparent 70%);
+  filter: blur(2px);
+  pointer-events: none;
+}
+
+.box-3d {
+  position: absolute;
+  left: 50%;
+  top: 54%;
+  width: var(--box-w);
+  height: var(--box-h);
+  transform-style: preserve-3d;
+  transform: translate(-50%, -50%) rotateX(-20deg) rotateY(-30deg);
+  will-change: transform;
+}
+
+.box-face,
+.box-lid-face {
+  position: absolute;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.box-face {
+  backface-visibility: hidden;
+}
+
+.box-front,
+.box-back {
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+}
+
+.box-front {
+  background-image: url("/images/box-front.webp");
+  transform: translateZ(calc(var(--box-d) / 2));
+  box-shadow:
+    inset 16px 0 24px rgba(18, 40, 79, 0.05),
+    inset -8px 0 16px rgba(255, 255, 255, 0.22);
+}
+
+.box-back {
+  background-image: url("/images/box-back.webp");
+  transform: rotateY(180deg) translateZ(calc(var(--box-d) / 2));
+}
+
+.box-left,
+.box-right {
+  width: var(--box-d);
+  height: 100%;
+  top: 0;
+  left: calc((var(--box-w) - var(--box-d)) / 2);
+}
+
+.box-left {
+  background-image: url("/images/box-left.webp");
+  transform: rotateY(-90deg) translateZ(calc(var(--box-w) / 2));
+  filter: brightness(0.93);
+}
+
+.box-right {
+  background-image: url("/images/box-right.webp");
+  transform: rotateY(90deg) translateZ(calc(var(--box-w) / 2));
+  filter: brightness(1.04);
+}
+
+.box-bottom {
+  width: 100%;
+  height: var(--box-d);
+  left: 0;
+  top: calc((var(--box-h) - var(--box-d)) / 2);
+  background-image: url("/images/box-bottom.webp");
+  transform: rotateX(-90deg) translateZ(calc(var(--box-h) / 2));
+}
+
+.box-cavity {
+  position: absolute;
+  width: calc(100% - 10px);
+  height: calc(var(--box-d) - 10px);
+  left: 5px;
+  top: calc((var(--box-h) - var(--box-d)) / 2);
+  background: linear-gradient(180deg, #9ec4e6 0%, #6ea3d0 100%);
+  transform: rotateX(90deg) translateZ(calc(var(--box-h) / 2 - 8px));
+  box-shadow: inset 0 12px 20px rgba(18, 40, 79, 0.2);
+}
+
+.box-lid-hinge {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 0;
+  transform-style: preserve-3d;
+  transform: translateZ(calc(var(--box-d) / -2));
+}
+
+.box-lid {
+  position: absolute;
+  width: 100%;
+  height: var(--box-d);
+  left: 0;
+  top: 0;
+  transform-style: preserve-3d;
+  transform-origin: 50% 0%;
+  transform: rotateX(90deg);
+  will-change: transform;
+}
+
+.box-lid-top,
+.box-lid-under,
+.box-lid-flap {
+  inset: 0;
+}
+
+.box-lid-top {
+  background-image: url("/images/box-lid.webp");
+  transform: translateZ(1.2px);
+  box-shadow:
+    inset 0 0 0 1px rgba(61, 116, 213, 0.16),
+    0 10px 18px rgba(18, 40, 79, 0.1);
+}
+
+.box-lid-under {
+  background:
+    linear-gradient(180deg, #ffffff, #dceaf8);
+  box-shadow: inset 0 0 0 1px rgba(61, 116, 213, 0.18);
+  transform: rotateX(180deg) translateZ(1.2px);
+}
+
+.box-lid-flap {
+  height: calc(var(--box-d) * 0.42);
+  top: auto;
+  bottom: 0;
+  background: #f4f8fd;
+  transform-origin: 50% 100%;
+  transform: rotateX(90deg) translateZ(1px);
+  box-shadow: inset 0 0 0 1px rgba(61, 116, 213, 0.08);
+}
+
+.hero-patch {
+  position: absolute;
+  width: calc(var(--box-w) * 0.72);
+  height: auto;
+  left: 50%;
+  top: 8%;
+  transform: translate3d(-50%, 42%, 18px) scale(0.72);
+  opacity: 0;
+  pointer-events: none;
+  filter: drop-shadow(0 10px 12px rgba(18, 40, 79, 0.16));
+  will-change: transform, opacity;
+}
+
+.hero-patch-b {
+  width: calc(var(--box-w) * 0.68);
+}
+
+.hero-copy-final {
+  opacity: 0;
+}
+
+.hero-reduced .hero-patch {
+  opacity: 1;
+}
+
+.hero-reduced .hero-patch-a {
+  transform: translate3d(-128%, -118%, 80px) rotate(-18deg) scale(1);
+}
+
+.hero-reduced .hero-patch-b {
+  transform: translate3d(28%, -108%, 90px) rotate(16deg) scale(1);
+}
+
+@media (max-width: 767px) {
+  .hero-reduced .hero-patch-a {
+    transform: translate3d(-108%, -108%, 80px) rotate(-18deg) scale(1);
+  }
+
+  .hero-reduced .hero-patch-b {
+    transform: translate3d(8%, -100%, 90px) rotate(16deg) scale(1);
+  }
+}
+
+.hero-reduced .box-lid {
+  transform: rotateX(-108deg);
+}
+
+.hero-reduced .hero-copy-start {
+  opacity: 0;
+}
+
+.hero-reduced .hero-copy-final {
+  opacity: 1;
+}
+
+@media (min-width: 768px) {
+  .hero-scroll {
+    height: 320vh;
+  }
+
+  .hero-pin {
+    top: 80px;
+    height: calc(100dvh - 80px);
+  }
+
+  .box-scene {
+    --box-w: 268px;
+    height: min(78vh, 680px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-scroll {
+    height: auto;
+  }
+
+  .hero-pin {
+    position: relative;
+    top: 0;
+    height: auto;
+    min-height: calc(100dvh - 64px);
+    overflow: visible;
+    padding-bottom: 3rem;
+  }
+}
