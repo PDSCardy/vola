@@ -50,8 +50,8 @@ type CartContextValue = CartState & {
   removeItem: (lineId: string) => Promise<void>;
 };
 
-const LOCAL_CART_KEY = "vola-local-cart";
-const SHOPIFY_CART_KEY = "vola-shopify-cart-id";
+const LOCAL_CART_KEY = "volsa-local-cart";
+const SHOPIFY_CART_KEY = "volsa-shopify-cart-id";
 
 const CartContext = createContext<CartContextValue | null>(null);
 

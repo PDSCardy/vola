@@ -1,4 +1,4 @@
-const PRODUCTION_SITE_URL = "https://vola.com";
+const PRODUCTION_SITE_URL = "https://volsabeauty.com";
 
 export function getSiteUrl() {
   const fromEnv = process.env.NEXT_PUBLIC_SITE_URL?.trim();
@@ -18,8 +18,8 @@ export function getSiteUrl() {
 }
 
 export const siteConfig = {
-  name: "Vola",
+  name: "Volsa",
   tagline: "Up and at 'em.",
   description:
-    "Vola makes under-eye patches for a fresher start. Clean, easy, and ready when you are.",
+    "Volsa Beauty makes under-eye patches for a fresher start. Clean, easy, and ready when you are.",
 };

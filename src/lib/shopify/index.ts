@@ -42,8 +42,8 @@ function mapImage(image: ShopifyImage | null, fallbackAlt: string) {
     return {
       src: "/images/box-hero-cutout.png",
       alt: fallbackAlt,
-      width: 692,
-      height: 1000,
+      width: 527,
+      height: 809,
     };
   }
 

@@ -61,14 +61,14 @@
 }
 
 :root {
-  --vola-blue: #3d74d5;
-  --vola-sky: #52aff1;
-  --vola-navy: #12284f;
-  --vola-ink: #1b335c;
-  --vola-mist: #f4f8fd;
-  --vola-cloud: #e7f1fb;
-  --vola-foam: #d5e8f8;
-  --vola-line: #d5e3f2;
+  --volsa-blue: #3d74d5;
+  --volsa-sky: #52aff1;
+  --volsa-navy: #12284f;
+  --volsa-ink: #1b335c;
+  --volsa-mist: #f4f8fd;
+  --volsa-cloud: #e7f1fb;
+  --volsa-foam: #d5e8f8;
+  --volsa-line: #d5e3f2;
   --background: #f7fbff;
   --foreground: #12284f;
 }
@@ -76,14 +76,14 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --color-vola-blue: var(--vola-blue);
-  --color-vola-sky: var(--vola-sky);
-  --color-vola-navy: var(--vola-navy);
-  --color-vola-ink: var(--vola-ink);
-  --color-vola-mist: var(--vola-mist);
-  --color-vola-cloud: var(--vola-cloud);
-  --color-vola-foam: var(--vola-foam);
-  --color-vola-line: var(--vola-line);
+  --color-volsa-blue: var(--volsa-blue);
+  --color-volsa-sky: var(--volsa-sky);
+  --color-volsa-navy: var(--volsa-navy);
+  --color-volsa-ink: var(--volsa-ink);
+  --color-volsa-mist: var(--volsa-mist);
+  --color-volsa-cloud: var(--volsa-cloud);
+  --color-volsa-foam: var(--volsa-foam);
+  --color-volsa-line: var(--volsa-line);
   --font-brand: "All Round Gothic", var(--font-nunito), ui-rounded, sans-serif;
   --font-sans: "Articulat CF", var(--font-manrope), ui-sans-serif, sans-serif;
 }
@@ -110,7 +110,7 @@ h3,
 
 ::selection {
   background: #cfe6fb;
-  color: var(--vola-navy);
+  color: var(--volsa-navy);
 }
 
 .hero-scroll {

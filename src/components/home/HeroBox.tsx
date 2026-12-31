@@ -120,29 +120,29 @@ export function HeroBox() {
         <div className="mx-auto grid h-full max-w-6xl items-center gap-6 px-4 pb-8 pt-6 sm:px-6 lg:grid-cols-[1fr_1.05fr]">
           <div className="relative z-10 max-w-xl">
             <div className="hero-copy-start">
-              <p className="text-sm font-semibold uppercase tracking-[0.22em] text-vola-blue">
+              <p className="text-sm font-semibold uppercase tracking-[0.22em] text-volsa-blue">
                 {homeCopy.heroKicker}
               </p>
-              <h1 className="mt-3 font-brand text-4xl leading-tight text-vola-navy sm:text-6xl">
+              <h1 className="mt-3 font-brand text-4xl leading-tight text-volsa-navy sm:text-6xl">
                 {homeCopy.heroTitle}
               </h1>
-              <p className="mt-4 max-w-md text-base leading-7 text-vola-ink/80 sm:text-lg">
+              <p className="mt-4 max-w-md text-base leading-7 text-volsa-ink/80 sm:text-lg">
                 {homeCopy.heroBody}
               </p>
             </div>
             <div className="hero-copy-final absolute inset-x-0 top-0">
-              <p className="text-sm font-semibold uppercase tracking-[0.22em] text-vola-blue">
+              <p className="text-sm font-semibold uppercase tracking-[0.22em] text-volsa-blue">
                 Fresh start
               </p>
-              <h2 className="mt-3 font-brand text-4xl leading-tight text-vola-navy sm:text-6xl">
+              <h2 className="mt-3 font-brand text-4xl leading-tight text-volsa-navy sm:text-6xl">
                 Open. Place. Go.
               </h2>
-              <p className="mt-4 max-w-md text-base leading-7 text-vola-ink/80 sm:text-lg">
+              <p className="mt-4 max-w-md text-base leading-7 text-volsa-ink/80 sm:text-lg">
                 Two patches rise out of the box and the day can start feeling lighter.
               </p>
               <Link
                 href="/shop"
-                className="mt-6 inline-flex h-12 items-center rounded-full bg-vola-blue px-6 text-sm font-semibold text-white"
+                className="mt-6 inline-flex h-12 items-center rounded-full bg-volsa-blue px-6 text-sm font-semibold text-white"
               >
                 {homeCopy.heroCta}
               </Link>
@@ -186,7 +186,7 @@ export function HeroBox() {
             </div>
           </div>
         </div>
-        <p className="hero-cue pointer-events-none absolute bottom-5 left-1/2 -translate-x-1/2 text-xs font-medium uppercase tracking-[0.24em] text-vola-ink/50">
+        <p className="hero-cue pointer-events-none absolute bottom-5 left-1/2 -translate-x-1/2 text-xs font-medium uppercase tracking-[0.24em] text-volsa-ink/50">
           Scroll to open
         </p>
       </div>

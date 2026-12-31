@@ -24,21 +24,21 @@ const siteUrl = getSiteUrl();
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Vola | Under-eye patches",
-    template: "%s | Vola",
+    default: "Volsa Beauty | Under-eye patches",
+    template: "%s | Volsa",
   },
   description: siteConfig.description,
-  applicationName: "Vola",
+  applicationName: "Volsa Beauty",
   openGraph: {
     type: "website",
-    siteName: "Vola",
-    title: "Vola | Under-eye patches",
+    siteName: "Volsa Beauty",
+    title: "Volsa Beauty | Under-eye patches",
     description: siteConfig.description,
     url: siteUrl,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vola | Under-eye patches",
+    title: "Volsa Beauty | Under-eye patches",
     description: siteConfig.description,
   },
 };

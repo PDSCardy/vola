@@ -28,16 +28,16 @@ export function NewsletterForm() {
         value={email}
         onChange={(event) => setEmail(event.target.value)}
         placeholder="Your email"
-        className="h-12 flex-1 rounded-full border border-vola-line bg-white px-5 text-sm outline-none ring-vola-sky focus:ring-2"
+        className="h-12 flex-1 rounded-full border border-volsa-line bg-white px-5 text-sm outline-none ring-volsa-sky focus:ring-2"
       />
       <button
         type="submit"
-        className="h-12 rounded-full bg-vola-blue px-6 text-sm font-semibold text-white transition hover:bg-[#3266c2]"
+        className="h-12 rounded-full bg-volsa-blue px-6 text-sm font-semibold text-white transition hover:bg-[#3266c2]"
       >
         Notify me
       </button>
       {submitted ? (
-        <p className="basis-full text-sm text-vola-ink/80">
+        <p className="basis-full text-sm text-volsa-ink/80">
           Thanks. Newsletter delivery is not connected yet.
         </p>
       ) : null}

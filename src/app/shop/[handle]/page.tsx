@@ -54,7 +54,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
           {product.images.slice(0, 3).map((image) => (
             <div
               key={image.src}
-              className="flex aspect-square items-center justify-center rounded-3xl bg-vola-mist"
+              className="flex aspect-square items-center justify-center rounded-3xl bg-volsa-mist"
             >
               <Image
                 src={image.src}
@@ -69,11 +69,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
       </div>
 
       <div className="lg:pt-6">
-        <p className="text-sm font-semibold uppercase tracking-[0.2em] text-vola-blue">
-          Vola
+        <p className="text-sm font-semibold uppercase tracking-[0.2em] text-volsa-blue">
+          Volsa
         </p>
-        <h1 className="mt-3 font-brand text-4xl text-vola-navy">{product.title}</h1>
-        <p className="mt-3 text-lg text-vola-ink">
+        <h1 className="mt-3 font-brand text-4xl text-volsa-navy">{product.title}</h1>
+        <p className="mt-3 text-lg text-volsa-ink">
           {formatPrice(
             product.price.amount,
             product.price.currencyCode,
@@ -81,11 +81,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
           )}
         </p>
         {product.price.placeholder ? (
-          <p className="mt-2 text-sm text-vola-ink/70">
+          <p className="mt-2 text-sm text-volsa-ink/70">
             Placeholder price. Live pricing appears when Shopify is connected.
           </p>
         ) : null}
-        <p className="mt-6 max-w-lg text-base leading-7 text-vola-ink/80">
+        <p className="mt-6 max-w-lg text-base leading-7 text-volsa-ink/80">
           {product.description}
         </p>
         <div className="mt-8">

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build web-ready Vola brand and product image variations from the source photos."""
+"""Build web-ready Volsa brand and product image variations from the source photos."""
 
 from __future__ import annotations
 
@@ -14,12 +14,11 @@ ROOT = Path(__file__).resolve().parents[1]
 UPLOADS = Path("/home/ubuntu/.cursor/projects/workspace/uploads")
 OUT = ROOT / "public" / "images"
 APP = ROOT / "src" / "app"
-DEBUG = Path("/tmp/vola-debug")
+DEBUG = Path("/tmp/volsa-debug")
 
 SOURCES = {
-    "logo": UPLOADS / "vola-logo-color_6a50.png",
-    "mark": UPLOADS / "vola-mark-color_9098.png",
-    "hero": UPLOADS / "eye-box-hero_0d8e.png",
+    "logo": UPLOADS / "volsa-logo-color_859d.png",
+    "hero": UPLOADS / "volsa-patch-box-hero_719a.png",
     "eye_patches": UPLOADS / "eye_patches_aa35.png",
     "bent": UPLOADS / "patch_bent_ca63.png",
     "asym": UPLOADS / "patches_asymmetrical_8716.png",
@@ -251,21 +250,21 @@ def make_favicon_and_og(logo: Image.Image, mark: Image.Image, box: Image.Image) 
     save_png(og, APP / "opengraph-image.png")
     save_png(og, OUT / "og.png")
     (APP / "opengraph-image.alt.txt").write_text(
-        "Vola under-eye patches and logo on a light blue background",
+        "Volsa under-eye patches and logo on a light blue background",
         encoding="utf-8",
     )
 
 
 def optimize_logo(logo: Image.Image, mark: Image.Image) -> None:
-    save_png(logo, OUT / "vola-logo-color.png")
-    save_webp(logo, OUT / "vola-logo-color.webp", quality=92)
-    save_png(mark, OUT / "vola-mark-color.png")
-    save_webp(mark, OUT / "vola-mark-color.webp", quality=92)
+    save_png(logo, OUT / "volsa-logo-color.png")
+    save_webp(logo, OUT / "volsa-logo-color.webp", quality=92)
+    save_png(mark, OUT / "volsa-mark-color.png")
+    save_webp(mark, OUT / "volsa-mark-color.webp", quality=92)
 
     logo_sm = logo.copy()
     logo_sm.thumbnail((640, 240), Image.Resampling.LANCZOS)
-    save_png(logo_sm, OUT / "vola-logo-header.png")
-    save_webp(logo_sm, OUT / "vola-logo-header.webp", quality=92)
+    save_png(logo_sm, OUT / "volsa-logo-header.png")
+    save_webp(logo_sm, OUT / "volsa-logo-header.webp", quality=92)
 
 
 def main() -> None:
@@ -274,7 +273,8 @@ def main() -> None:
     DEBUG.mkdir(parents=True, exist_ok=True)
 
     logo = Image.open(SOURCES["logo"]).convert("RGBA")
-    mark = Image.open(SOURCES["mark"]).convert("RGBA")
+    mark_path = OUT / "volsa-mark-color.png"
+    mark = Image.open(mark_path).convert("RGBA") if mark_path.exists() else logo.crop((0, 0, 310, logo.height))
     optimize_logo(logo, mark)
 
     box = cutout_rembg(SOURCES["hero"])

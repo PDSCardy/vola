@@ -36,39 +36,39 @@ export type CatalogProduct = {
  */
 export const placeholderProducts: CatalogProduct[] = [
   {
-    id: "placeholder-vola-eye-masks",
-    handle: "vola-eye-masks",
-    title: "Vola Eye Masks",
+    id: "placeholder-volsa-eye-masks",
+    handle: "volsa-eye-masks",
+    title: "Volsa Eye Masks",
     description:
       "A box of under-eye patches for the mornings after late nights. Six pairs, fragrance free, and easy to keep in a bag or on a desk.",
     featuredImage: {
       src: "/images/box-hero-cutout.png",
-      alt: "Vola Eye Masks box",
-      width: 692,
-      height: 1000,
+      alt: "Volsa Eye Masks box",
+      width: 527,
+      height: 809,
     },
     images: [
       {
         src: "/images/box-hero-cutout.png",
-        alt: "Vola Eye Masks box",
-        width: 692,
-        height: 1000,
+        alt: "Volsa Eye Masks box",
+        width: 527,
+        height: 809,
       },
       {
         src: "/images/patches-pair.png",
-        alt: "A pair of Vola under-eye patches",
+        alt: "A pair of Volsa under-eye patches",
         width: 766,
         height: 636,
       },
       {
         src: "/images/patches-asym.png",
-        alt: "Vola under-eye patches stacked together",
+        alt: "Volsa under-eye patches stacked together",
         width: 1024,
         height: 1024,
       },
       {
         src: "/images/patches-crossed.png",
-        alt: "Vola under-eye patches crossed",
+        alt: "Volsa under-eye patches crossed",
         width: 1024,
         height: 1024,
       },
@@ -80,7 +80,7 @@ export const placeholderProducts: CatalogProduct[] = [
     },
     variants: [
       {
-        id: "placeholder-vola-eye-masks-default",
+        id: "placeholder-volsa-eye-masks-default",
         title: "6 pairs",
         availableForSale: true,
         price: {

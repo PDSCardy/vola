@@ -1,6 +1,6 @@
-# Vola
+# Volsa
 
-Marketing and headless storefront for Vola, a beauty brand that sells under-eye patches.
+Marketing and headless storefront for Volsa Beauty, a brand that sells under-eye patches. The production domain is `https://volsabeauty.com`.
 
 ## Stack
 
@@ -23,7 +23,7 @@ Copy `.env.example` to `.env.local` and fill in what you have.
 
 | Variable | Purpose |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Canonical site URL for metadata, sitemap, and Open Graph. Production default is `https://vola.com` if this is unset. |
+| `NEXT_PUBLIC_SITE_URL` | Canonical site URL for metadata, sitemap, and Open Graph. Production default is `https://volsabeauty.com` if this is unset. |
 | `SHOPIFY_STORE_DOMAIN` | Store domain only, for example `your-store.myshopify.com`. |
 | `SHOPIFY_STOREFRONT_ACCESS_TOKEN` | Storefront API token. Sent as `X-Shopify-Storefront-Access-Token`. |
 | `SHOPIFY_STOREFRONT_API_VERSION` | Optional. Defaults to `2026-10`. |
